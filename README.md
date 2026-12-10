@@ -10,6 +10,10 @@ Enter a Taiwan stock code such as `2330` to explore two questions in one convers
 
 For Taiwan stock `2344`, the CNN classified the five-day outlook as bullish with 54.24% confidence. The chart shows the seven trading days used as input.
 
+The `2344 MACD` query also displays two technical analysis charts. The upper chart shows price movements as candlesticks with 5-, 10-, and 20-day moving averages. The lower chart shows the MACD line, signal line, and histogram for inspecting price momentum.
+
+<img src="docs/images/2344-candlestick-macd.webp" alt="Stock 2344 candlestick chart with moving averages above the MACD line, signal line, and histogram" width="600">
+
 ## From ticker to analysis
 
 ![System architecture showing the CNN prediction and n8n analysis paths returning to the React chat interface](docs/images/stock-analysis-architecture.png)
