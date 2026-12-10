@@ -4,6 +4,12 @@
 
 Enter a Taiwan stock code such as `2330` to explore two questions in one conversation: **What does the recent price chart suggest, and how does that signal fit the broader picture?** The project pairs a convolutional neural network (CNN) that reads stock charts with a conversational workflow that brings together technical indicators, institutional trading activity, company fundamentals, and news. The React interface displays the chart, the model’s directional prediction, and the written analysis together so the user can ask a follow-up question.
 
+## Example prediction
+
+<img src="docs/images/2344-prediction.webp" alt="Stock 2344 prediction card showing a bullish classification, 54.24% confidence, and the seven-day input chart" width="460">
+
+For Taiwan stock `2344`, the CNN classified the five-day outlook as bullish with 54.24% confidence. The chart shows the seven trading days used as input.
+
 ## From ticker to analysis
 
 ![System architecture showing the CNN prediction and n8n analysis paths returning to the React chat interface](docs/images/stock-analysis-architecture.png)
